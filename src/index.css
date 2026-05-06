@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #24212a;
+  background: #f8f4fa;
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: 'Manrope', Inter, Arial, sans-serif;
+  background:
+    linear-gradient(180deg, rgba(248, 244, 250, 0.98), rgba(255, 253, 254, 0.96) 44%, rgba(248, 244, 250, 1)),
+    #f8f4fa;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  color: #fff;
+  background: #8b3dff;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    color: #24102f;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: 0;
+  }
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
+  }
+
+  .section-pad {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .eyebrow {
+    @apply mb-3 inline-flex items-center gap-2 text-sm font-semibold uppercase text-violet-accent;
+  }
+
+  .surface {
+    @apply rounded-lg border border-deep-purple/10 bg-pearl/90 shadow-soft backdrop-blur;
+  }
+
+  .btn-primary {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-deep-purple px-6 py-3 text-sm font-semibold text-white shadow-glow transition hover:-translate-y-0.5 hover:bg-violet-accent focus:outline-none focus:ring-2 focus:ring-violet-accent focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-deep-purple/20 bg-white/80 px-6 py-3 text-sm font-semibold text-deep-purple transition hover:-translate-y-0.5 hover:border-violet-accent hover:text-violet-accent focus:outline-none focus:ring-2 focus:ring-violet-accent focus:ring-offset-2;
+  }
+
+  .field {
+    @apply w-full rounded-lg border border-deep-purple/20 bg-white px-4 py-3 text-sm text-graphite outline-none transition placeholder:text-graphite/40 focus:border-violet-accent focus:ring-2 focus:ring-lavender/50;
+  }
+
+  .error-text {
+    @apply mt-2 text-sm font-medium text-red-700;
+  }
+}
